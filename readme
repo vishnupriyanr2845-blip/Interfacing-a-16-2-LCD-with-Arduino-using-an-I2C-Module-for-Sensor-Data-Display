@@ -1,3 +1,4 @@
+```
 EXPERIMENT: INTERFACING A 16×2 LCD WITH ARDUINO USING AN I2C MODULE FOR SENSOR DATA DISPLAY
 AIM
 To interface a 16×2 LCD display with Arduino UNO using an I2C module and display temperature and humidity values obtained from a DHT11 sensor.
@@ -95,6 +96,7 @@ Wait for a short time.
 Repeat the process continuously.
 Stop.
 ARDUINO PROGRAM
+```
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>
@@ -146,6 +148,7 @@ void loop()
 
   delay(2000);
 }
+```
 OBSERVATION
 S.No	Temperature (°C)	Humidity (%)
 1	25	60
